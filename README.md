@@ -58,6 +58,12 @@ the revised writer is labeled `teacher_revision`. Empty revisions cannot be expo
 
 On Windows, you can also double-click `run_app.bat` after installation.
 
+For a short live demonstration, upload `demo/short_passage_en.txt` and request **one
+question**. French/Arabic counterparts and clearly labeled saved English outputs are
+included. One local run took about **107 seconds**, including model loading and QA;
+this is a measured example, not a latency guarantee. Rehearse before choosing two
+questions. These synthetic demo files are not training data or held-out quality evidence.
+
 Install the core and Qwen weights using the setup commands below. Cached models work
 offline. Generation is disabled with a setup message if the required Qwen weights are
 missing. Automatic checks suggest questions for review; they do not certify correctness.

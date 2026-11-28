@@ -2,6 +2,12 @@
 
 This maps the supplied 100-point rubric to concrete artifacts. It is not a grade guarantee.
 
+The instructor's `NLP_29_Projects_Bonus_Grades.pdf` classifies **05 — Automatic Question
+Generation** as **Very Advanced**, eligible for **0 to +5 bonus points** after the normal
+100-point assessment. The bonus depends on demonstrated technical completion and evidence;
+it is not automatically earned by selecting the topic. The maximum raw score is 105/100,
+subject to the university's recording cap. The same feasible CPU/free-computing scope remains.
+
 | Criterion | Points | Evidence |
 |---|---:|---|
 | Dataset suitability, sources, exploration, splits | 15 | Sources/licenses and manifests; exact span checks; near-duplicate/title audit; article-isolated sensitivity; expanded SQuAD/NewsQuAD-fr/TyDiQA+ARCD splits; SciQ science curriculum with full raw held-out passage/question protection |

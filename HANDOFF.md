@@ -1,5 +1,11 @@
 # Ready for your review — 28 November 2026
 
+Finish the project artifacts first, then use the remaining three weeks for understanding
+and rehearsal. Short English/French/Arabic files are in `demo/`; start the live demo with
+one question. The final app stays on the same fixed workflow. The instructor's bonus
+policy classifies Project 05 as Very Advanced, eligible for up to +5 only when the
+advanced implementation and evidence are demonstrated; no bonus or grade is guaranteed.
+
 Full-chapter uploads now use automatic token-aware sections. The 40-page/20,000-character
 restrictions are removed: files can be up to 50 MB and text up to one million characters.
 Choose up to 20 questions; the UI reports sampled section coverage. The supplied arrays

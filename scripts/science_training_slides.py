@@ -30,12 +30,8 @@ def replace_text(shape, text):
             paragraph.text = line
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--source", type=Path, required=True, help="Preserved PPTX snapshot, not the user's live open deck.")
-    parser.add_argument("--output", type=Path, required=True, help="Closed destination file or a new review copy.")
-    args = parser.parse_args()
-    deck = Presentation(args.source)
+def update(source, output):
+    deck = Presentation(source)
     existing = [s for s in deck.slides if generated_results_slide(s) or s.name == "QuestionForge-science-v4"]
     if len(deck.slides) != 12 or len(existing) != 1:
         raise ValueError("Expected 12 slides and one generated results slide. Preserve custom content before editing.")
@@ -82,9 +78,18 @@ def main():
                 replace_text(shape, "Encoder–decoder generation with native-language and educational LoRA adaptation.")
             if shape.text.startswith("Validation loss fell in English, French and Arabic.\nHeld-out gains vary"):
                 replace_text(shape, "Science adaptation improved reference-wording agreement.\nSource inspections still find copied and malformed questions.\nHuman educational-value ratings remain pending.")
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    deck.save(args.output)
-    print("Updated the generated science slide; preserved 12 slides and earlier notes:", args.output)
+    output = Path(output)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    deck.save(output)
+    print("Updated the generated science slide; preserved 12 slides and earlier notes:", output)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--source", type=Path, required=True, help="Preserved PPTX snapshot, not the user's live open deck.")
+    parser.add_argument("--output", type=Path, required=True, help="Closed destination file or a new review copy.")
+    args = parser.parse_args()
+    update(args.source, args.output)
 
 
 if __name__ == "__main__":

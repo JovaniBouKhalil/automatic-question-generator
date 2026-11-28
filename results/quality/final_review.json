@@ -32,5 +32,11 @@
   "document_orchestration_changed": true,
   "private_document_development_cases": 2,
   "private_documents_used_for_training": false,
-  "long_document_evidence_scope": "Private development reproductions, not an independent quality benchmark."
+  "long_document_evidence_scope": "Private development reproductions, not an independent quality benchmark.",
+  "short_demo_real_app_checks": 1,
+  "short_demo_generation_and_check_seconds": 106.97894800000358,
+  "presentation_final_workflow_synced": true,
+  "project_difficulty": "Very Advanced",
+  "maximum_eligible_bonus": 5,
+  "bonus_awarded": null
 }

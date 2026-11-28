@@ -28,11 +28,22 @@ def color(value):
 def ensure_destination_closed():
     """Never regenerate a user's open presentation and discard its unsaved edits."""
     if os.name == "nt":
+        script = """
+if (-not (Get-Process POWERPNT -ErrorAction SilentlyContinue)) { exit 0 }
+try { $app = [Runtime.InteropServices.Marshal]::GetActiveObject('PowerPoint.Application') }
+catch { exit 2 }
+try {
+    foreach ($deck in $app.Presentations) {
+        if ($deck.FullName -eq $env:QUESTIONFORGE_DECK_TARGET) { exit 1 }
+    }
+}
+finally { [void][Runtime.InteropServices.Marshal]::ReleaseComObject($app) }
+"""
         result = subprocess.run(["powershell", "-NoProfile", "-Command",
-                                 "if (Get-Process POWERPNT -ErrorAction SilentlyContinue) { exit 1 }"],
-                                capture_output=True, creationflags=subprocess.CREATE_NO_WINDOW)
+                                 script], capture_output=True, creationflags=subprocess.CREATE_NO_WINDOW,
+                                env={**os.environ, "QUESTIONFORGE_DECK_TARGET": str(ROOT / "presentation/QuestionForge.pptx")})
         if result.returncode:
-            raise RuntimeError("PowerPoint is open. Preserve your edits and close it before regenerating, or use an explicit snapshot/output copy.")
+            raise RuntimeError("The workspace deck is open, or PowerPoint is busy and cannot be checked. Close that deck before regenerating; other presentations may stay open.")
 
 
 def textbox(slide, text, x, y, w, h, size=20, fill=INK, bold=False):
@@ -239,6 +250,12 @@ def main():
         extend()
     if (ROOT / "results/expanded_training/summary.json").exists():
         from scripts.expanded_training_slides import update
+        update(output / "QuestionForge.pptx", output / "QuestionForge.pptx")
+    if (ROOT / "results/science_evaluation_test/summary.json").exists():
+        from scripts.science_training_slides import update
+        update(output / "QuestionForge.pptx", output / "QuestionForge.pptx")
+    if all((ROOT / f"results/learning_role_{name}_v1/summary.json").exists() for name in ["educational", "classroom"]):
+        from scripts.learning_quality_slides import update
         update(output / "QuestionForge.pptx", output / "QuestionForge.pptx")
     print(f"Created {len(Presentation(output / 'QuestionForge.pptx').slides)} slides: presentation/QuestionForge.pptx")
 

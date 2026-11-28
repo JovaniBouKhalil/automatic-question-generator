@@ -1,0 +1,1 @@
+A solar panel converts light into electrical energy. A battery stores electrical energy for later use. A charge controller regulates charging to protect the battery from overcharging.

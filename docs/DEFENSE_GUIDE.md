@@ -2,15 +2,17 @@
 
 ## A five-minute demonstration
 
-1. Launch `python -m streamlit run app.py`. Start in English with a classroom example.
-2. Enter a specific target answer from the passage. Generate a question and show its evidence.
+1. Launch `python -m streamlit run app.py`. Select English, upload `demo/short_passage_en.txt`, and choose **one question**.
+2. Leave target answers blank, optionally specify a function-focused objective, then generate and show its evidence.
 3. Explain the independent QA answer, token F1 and uncalibrated span score. Inspect a weak example.
-4. Repeat in French and Arabic; point out Arabic text direction and native-language checkpoints.
+4. Show French and Arabic prepared outputs, or generate them live only if rehearsal timing permits. Point out Arabic direction and native checkpoints.
 5. Hide answers for a student worksheet, then export the teacher answer key or Moodle XML.
 6. Open measured experiment results and compare baseline, greedy and beam decoding.
 
 Have cached models and the executed notebook ready. If the network is unavailable, cached
 inference works. The final app has one fixed Qwen/T5/QA workflow; prepare all its weights before the demo.
+The short demonstration files are in `demo/`. Rehearse the measured CPU latency before
+deciding whether to request a second question; full chapters are not needed for the live demo.
 
 ## Course connections
 
