@@ -1,5 +1,12 @@
 # Ready for your review — 28 November 2026
 
+The 12-slide deck now uses native editable pipeline, split and encoder–decoder
+diagrams, visual source/question comparisons, verifier-probe grids and larger measured
+charts. Test uncertainty and failure cases remain visible. See the slide overview in
+`presentation/preview/contact-sheet.png`; plot values and source hashes are recorded
+in `presentation/visuals/figure_data.json`. Rebuilding the presentation includes this
+visual layout automatically.
+
 Finish the project artifacts first, then use the remaining three weeks for understanding
 and rehearsal. Short English/French/Arabic files are in `demo/`; start the live demo with
 one question. The final app stays on the same fixed workflow. The instructor's bonus

@@ -257,6 +257,9 @@ def main():
     if all((ROOT / f"results/learning_role_{name}_v1/summary.json").exists() for name in ["educational", "classroom"]):
         from scripts.learning_quality_slides import update
         update(output / "QuestionForge.pptx", output / "QuestionForge.pptx")
+    if (ROOT / "results/quality/short_demo.json").exists():
+        from scripts.visual_presentation import update
+        update(output / "QuestionForge.pptx", output / "QuestionForge.pptx")
     print(f"Created {len(Presentation(output / 'QuestionForge.pptx').slides)} slides: presentation/QuestionForge.pptx")
 
 

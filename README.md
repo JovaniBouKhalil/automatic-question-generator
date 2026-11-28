@@ -257,6 +257,7 @@ were tuned using this probe.
 - [Rubric checklist](docs/RUBRIC_CHECKLIST.md)
 - [Technical defense and demo guide](docs/DEFENSE_GUIDE.md)
 - Presentation: `presentation/QuestionForge.pptx`, generated from measured outputs
+- Slide overview: `presentation/preview/contact-sheet.png`; native editable diagrams and readable charts use saved results, with plot data/source hashes in `presentation/visuals/figure_data.json`
 - Submission ZIP: `submission/QuestionForge-submission.zip`, excludes caches and backbone weights
 - Review handoff: `HANDOFF.md`, completed after validation
 

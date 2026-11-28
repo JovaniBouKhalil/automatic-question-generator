@@ -36,3 +36,12 @@ finally {
     [GC]::Collect()
     [GC]::WaitForPendingFinalizers()
 }
+$previewPythonPath = Join-Path $projectRoot '.venv\Scripts\python.exe'
+if (Test-Path -LiteralPath $previewPythonPath) {
+    Push-Location -LiteralPath $projectRoot
+    try {
+        & $previewPythonPath -m scripts.visual_presentation --contact-sheet
+        if ($LASTEXITCODE -ne 0) { throw 'Slide export succeeded, but the contact sheet could not be refreshed.' }
+    }
+    finally { Pop-Location }
+}

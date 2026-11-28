@@ -1,0 +1,12 @@
+{
+  "presentation_slides": 12,
+  "pdf_pages": 12,
+  "chart_sources_verified": 17,
+  "benchmark_series_verified": 6,
+  "validation_trials_verified": 8,
+  "paired_test_intervals_verified": 2,
+  "verifier_control_counts_and_lora_fraction_match_sources": true,
+  "saved_demo_matches_recorded_output": true,
+  "model_or_prediction_changes": false,
+  "interpretation": "Visual and numeric consistency checked; illustrative diagrams are not measured attention maps or question-quality scores."
+}

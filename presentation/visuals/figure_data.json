@@ -1,0 +1,133 @@
+{
+  "scope": "Visual representations of saved results; no new experiments or model changes.",
+  "data": {
+    "benchmark": {
+      "rouge_l/baseline": [
+        28.690710038534235,
+        19.911247868761482,
+        12.239949896253277
+      ],
+      "rouge_l/greedy": [
+        46.13394000446497,
+        26.37230634227202,
+        29.635716727148953
+      ],
+      "rouge_l/beam4": [
+        50.581709872677706,
+        31.33068799161982,
+        31.907980711874238
+      ],
+      "answer_f1/baseline": [
+        87.05952380952382,
+        76.56466934599928,
+        31.3023088023088
+      ],
+      "answer_f1/greedy": [
+        83.95468509984639,
+        52.84298871063578,
+        38.135864135864146
+      ],
+      "answer_f1/beam4": [
+        86.87135176651307,
+        58.375,
+        38.246703499752286
+      ]
+    },
+    "science": {
+      "validation_trials": [
+        {
+          "trial": "lr1e-04_r16_d0.05",
+          "learning_rate": 0.0001,
+          "rank": 16,
+          "dropout": 0.05,
+          "best_dev_loss": 1.0514698355715855
+        },
+        {
+          "trial": "lr1e-04_r16_d0.15",
+          "learning_rate": 0.0001,
+          "rank": 16,
+          "dropout": 0.15,
+          "best_dev_loss": 1.0529092610314825
+        },
+        {
+          "trial": "lr1e-04_r8_d0.05",
+          "learning_rate": 0.0001,
+          "rank": 8,
+          "dropout": 0.05,
+          "best_dev_loss": 1.0735600029129886
+        },
+        {
+          "trial": "lr1e-04_r8_d0.15",
+          "learning_rate": 0.0001,
+          "rank": 8,
+          "dropout": 0.15,
+          "best_dev_loss": 1.0748669253523107
+        },
+        {
+          "trial": "lr3e-04_r16_d0.05",
+          "learning_rate": 0.0003,
+          "rank": 16,
+          "dropout": 0.05,
+          "best_dev_loss": 0.9963592723349043
+        },
+        {
+          "trial": "lr3e-04_r16_d0.15",
+          "learning_rate": 0.0003,
+          "rank": 16,
+          "dropout": 0.15,
+          "best_dev_loss": 1.0008983771629534
+        },
+        {
+          "trial": "lr3e-04_r8_d0.05",
+          "learning_rate": 0.0003,
+          "rank": 8,
+          "dropout": 0.05,
+          "best_dev_loss": 1.0192010027638267
+        },
+        {
+          "trial": "lr3e-04_r8_d0.15",
+          "learning_rate": 0.0003,
+          "rank": 8,
+          "dropout": 0.15,
+          "best_dev_loss": 1.019275872436691
+        }
+      ],
+      "selected_trial": "lr3e-04_r16_d0.05",
+      "paired_test_differences": [
+        {
+          "mean": 1.4836219336219338,
+          "ci95": [
+            -2.3402110389610375,
+            5.600927128427127
+          ]
+        },
+        {
+          "mean": -4.888888888888889,
+          "ci95": [
+            -12.345555555555555,
+            1.3019047619047615
+          ]
+        }
+      ]
+    }
+  },
+  "source_sha256": {
+    "results/benchmark_test/summary.json": "be8376ab75852356c44e37987013c6048f6a51d74680852187c229646582c0bb",
+    "results/benchmark_test/predictions.jsonl": "d9a8948303e0a56e17b5168ab7294d24a971a7ec7231d63a2cf16f9dcb3a0c80",
+    "results/data/manifest.json": "0b173524f94882367b96bb78b4612ec4a39d0c2bc3c355a4feaa533b64581b99",
+    "results/verifier_stress/summary.json": "fd915a859297ced2c1f00db00262b2ba2072a598759b425305ecbdf2171fe129",
+    "results/science_training/selection.json": "772ef21e0d52ecb298487d90c86db03f2d18051a2db3b00617a6a65565742fed",
+    "artifacts/english_lora/training_manifest.json": "c03d0db62f4574a60efbdc2a3fad55f59ce4a78f4896a09f3b27b572a97da0ed",
+    "results/quality/short_demo.json": "358933afedca40d0ebb3948248aef8594375f295991a59803a11a86f60a28026",
+    "results/science_evaluation_test/summary.json": "a1af78a257b1b7e671a4322b7e66465594891c3bdee22891cfcbe9614ee92af1",
+    "results/generalization_v1/science_summary.json": "defc92b30e881bf5a5de1f7d8b6e5009194525162678aa6a096c8f5450f4d185",
+    "results/science_training/lr1e-04_r16_d0.05.json": "9482a25a733cb71bed1ae829ab2535837051c962b8972ef9d2cc3cda601cdba0",
+    "results/science_training/lr1e-04_r16_d0.15.json": "4d1fee9ab2af3e94903697eb28a43b3c3c63455c1cf313482d04f16d4045b504",
+    "results/science_training/lr1e-04_r8_d0.05.json": "bc5b3815212f1d2e9e56a48529c4d68e2d10c4b0508ca3f7bf6f71292adaeb7c",
+    "results/science_training/lr1e-04_r8_d0.15.json": "ba90bb24fb7403d1c3dbbe6e1e69f73aa3671c6fc02a0534b2930faffb5918d4",
+    "results/science_training/lr3e-04_r16_d0.05.json": "4d46b2159baa9e8b48035fefd9ea75dd4dae98e2ec21fdd00e9b25bfb0758aed",
+    "results/science_training/lr3e-04_r16_d0.15.json": "927c3eb795eaf2394f226dd79a657655af64b57bf9f4a933af5ff2d6f484fed2",
+    "results/science_training/lr3e-04_r8_d0.05.json": "4dd412d82638dfbd6ef6c68eec53b2e604968a9d35ba52b881bbff71af692fc3",
+    "results/science_training/lr3e-04_r8_d0.15.json": "0afccd2b23b201d6cdff0a799edc3edad1d765829bb5f461fcad58692a302fda"
+  }
+}

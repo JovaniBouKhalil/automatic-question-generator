@@ -38,5 +38,10 @@
   "presentation_final_workflow_synced": true,
   "project_difficulty": "Very Advanced",
   "maximum_eligible_bonus": 5,
-  "bonus_awarded": null
+  "bonus_awarded": null,
+  "presentation_visual_refresh": true,
+  "presentation_chart_sources_verified": 17,
+  "presentation_visual_source_sha256": "d86f2ae31ea8bf163f3bdbf033203ff1710bdc0390e0518cc56517df3fdea6bf",
+  "presentation_pptx_sha256": "23e1b89ead9ebc994df339b1c64d6c40f7d295c06effd0d6ea405e3b67d7203e",
+  "presentation_pdf_sha256": "6b47781bddf33c4c3b81d163f2a2cb77226027a602cee038857ee9ab9e99022d"
 }
